@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | YIC Appointment System</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <aside class="sidebar">
+            <div class="brand brand-sidebar">
+                <div>
+                    <h1>Appointment</h1>
+                    <p>YIC Appointment</p>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="dashboard.html">Dashboard</a>
+                <a class="is-active" href="book-appointment.html">Book Appointment</a>
+                <a href="my-appointments.html">My Appointments</a>
+                <a href="profile.html">My Profile</a>
+            </nav>
+        </aside>
+
+        <div class="content-area">
+            <header class="topbar">
+                <div class="brand">
+                    <span class="brand-mark">YIC</span>
+                    <div>
+                        <h1>Appointment Scheduling System</h1>
+                        <p>Yanbu Industrial College</p>
+                    </div>
+                </div>
+            </header>
+
+            <main class="main-content">
+                <section class="panel-card">
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">Book Appointment</span>
+                            <h2>Find an available slot</h2>
+                            <p>Use the filters to browse appointment options by service, staff member, or date.</p>
+                        </div>
+                    </div>
+
+                    <form class="filter-grid" id="slot-filter-form">
+                        <div>
+                            <label for="service-filter">Service Type</label>
+                            <select id="service-filter" name="service">
+                                <option value="all">All Services</option>
+                                <option value="Academic Advising">Academic Advising</option>
+                                <option value="Career Guidance">Career Guidance</option>
+                                <option value="Registration Help">Registration Help</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="staff-filter">Staff Member</label>
+                            <select id="staff-filter" name="staff">
+                                <option value="all">All Staff</option>
+                                <option value="Dr. Sara Hassan">Dr. Sara Hassan</option>
+                                <option value="Dr. Reem Khaled">Dr. Reem Khaled</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="date-filter">Date</label>
+                            <input id="date-filter" name="date" type="date">
+                        </div>
+                        <div class="filter-action">
+                            <button class="btn btn-primary" type="submit">Search</button>
+                        </div>
+                    </form>
+
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Time</th>
+                                    <th>Staff</th>
+                                    <th>Service</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="slot-table-body">
+                                <tr data-service="Academic Advising" data-staff="Dr. Sara Hassan" data-date="2026-04-20">
+                                    <td>09:00 AM - 09:30 AM</td>
+                                    <td>Dr. Sara Hassan</td>
+                                    <td>Academic Advising</td>
+                                    <td>2026-04-20</td>
+                                    <td><span class="badge badge-success">Available</span></td>
+                                    <td><button class="btn btn-small book-btn" type="button">Book</button></td>
+                                </tr>
+                                <tr data-service="Academic Advising" data-staff="Dr. Sara Hassan" data-date="2026-04-20">
+                                    <td>10:00 AM - 10:30 AM</td>
+                                    <td>Dr. Sara Hassan</td>
+                                    <td>Academic Advising</td>
+                                    <td>2026-04-20</td>
+                                    <td><span class="badge badge-success">Available</span></td>
+                                    <td><button class="btn btn-small book-btn" type="button">Book</button></td>
+                                </tr>
+                                <tr data-service="Registration Help" data-staff="Dr. Reem Khaled" data-date="2026-04-21">
+                                    <td>11:00 AM - 11:30 AM</td>
+                                    <td>Dr. Reem Khaled</td>
+                                    <td>Registration Help</td>
+                                    <td>2026-04-21</td>
+                                    <td><span class="badge badge-success">Available</span></td>
+                                    <td><button class="btn btn-small book-btn" type="button">Book</button></td>
+                                </tr>
+                                <tr data-service="Career Guidance" data-staff="Dr. Sara Hassan" data-date="2026-04-22">
+                                    <td>12:30 PM - 01:00 PM</td>
+                                    <td>Dr. Sara Hassan</td>
+                                    <td>Career Guidance</td>
+                                    <td>2026-04-22</td>
+                                    <td><span class="badge badge-success">Available</span></td>
+                                    <td><button class="btn btn-small book-btn" type="button">Book</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p class="form-message" id="slot-feedback" aria-live="polite"></p>
+                </section>
+            </main>
+
+            <footer class="site-footer">
+                <p>© 2026 Yanbu Industrial College.</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Slots | YIC Appointment System</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <div>
+                    <h1>Appointment</h1>
+                    <p>YIC Appointment</p>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a class="is-active" href="manage-slots.html">Manage Slots</a>
+                <a href="manage-appointments.html">Manage Appointments</a>
+                <a href="admin-profile.html">Profile</a>
+            </nav>
+        </aside>
+
+        <div class="content-area">
+            <header class="topbar">
+                <div class="brand">
+                    <span class="brand-mark">YIC</span>
+                    <div>
+                        <h1>Appointment Scheduling System</h1>
+                        <p>Yanbu Industrial College</p>
+                    </div>
+                </div>
+            </header>
+
+            <main class="main-content">
+                <section class="panel-card">
+                    <span class="eyebrow">Manage Slots</span>
+                    <h2>Add New Time Slot</h2>
+
+                    <form class="filter-grid needs-validation" data-success-message="Time slot added successfully.">
+                        <div>
+                            <label for="slot-service">Service Type</label>
+                            <select id="slot-service" name="service">
+                                <option>Academic Advising</option>
+                                <option>Registration Help</option>
+                                <option>Career Guidance</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="slot-date">Date</label>
+                            <input id="slot-date" name="date" type="date" required>
+                        </div>
+                        <div>
+                            <label for="slot-time">Time</label>
+                            <input id="slot-time" name="time" type="text" placeholder="10:00 AM - 10:30 AM" required>
+                        </div>
+                        <div class="filter-action">
+                            <button class="btn btn-primary" type="submit">Add Slot</button>
+                        </div>
+                    </form>
+
+                    <p class="form-message" aria-live="polite"></p>
+
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Time</th>
+                                    <th>Date</th>
+                                    <th>Service</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>09:00 AM - 09:30 AM</td>
+                                    <td>2026-04-20</td>
+                                    <td>Academic Advising</td>
+                                    <td><span class="badge badge-success">Available</span></td>
+                                    <td><button class="btn btn-danger btn-small delete-row-btn" type="button">Delete</button></td>
+                                </tr>
+                                <tr>
+                                    <td>11:00 AM - 11:30 AM</td>
+                                    <td>2026-04-21</td>
+                                    <td>Registration Help</td>
+                                    <td><span class="badge badge-warning">Booked</span></td>
+                                    <td><button class="btn btn-danger btn-small delete-row-btn" type="button">Delete</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+
+            <footer class="site-footer">
+                <p>&copy; 2026 Yanbu Industrial College.</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

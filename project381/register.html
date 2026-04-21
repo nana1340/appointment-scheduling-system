@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | YIC Appointment System</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="auth-page">
+    <header class="topbar simple-topbar">
+        <div class="brand">
+            <span class="brand-mark">YIC</span>
+            <div>
+                <h1>Appointment Scheduling System</h1>
+                <p>Yanbu Industrial College</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="auth-card">
+            <article class="auth-visual">
+                <span class="eyebrow">Create Account</span>
+                <h2>Join the YIC booking portal</h2>
+                <p>Register using your university information and create your student account for appointment scheduling.</p>
+            </article>
+
+            <section class="auth-form-panel">
+                <form class="auth-form needs-validation" data-success-message="Registration demo completed successfully.">
+                    <h3>Sign Up</h3>
+                    <label for="full-name">Full Name</label>
+                    <input id="full-name" name="full_name" type="text" required>
+
+                    <label for="register-email">University Email</label>
+                    <input id="register-email" name="email" type="email" placeholder="student@stu.yic.edu.sa" required>
+
+                    <div class="form-grid">
+                        <div>
+                            <label for="student-id">Student ID</label>
+                            <input id="student-id" name="student_id" type="text" required>
+                        </div>
+                        <div>
+                            <label for="major">Major</label>
+                            <input id="major" name="major" type="text" required>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div>
+                            <label for="year-level">Year Level</label>
+                            <input id="year-level" name="year_level" type="text" required>
+                        </div>
+                        <div>
+                            <label for="role">Role</label>
+                            <select id="role" name="role">
+                                <option value="student">Student</option>
+                                <option value="admin">Admin</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <label for="phone">Phone Number</label>
+                    <input id="phone" name="phone" type="tel" required>
+
+                    <label for="register-password">Password</label>
+                    <input id="register-password" name="password" type="password" minlength="8" required>
+
+                    <label for="confirm-password">Confirm Password</label>
+                    <input id="confirm-password" name="confirm_password" type="password" minlength="8" required>
+
+                    <button type="submit" class="btn btn-primary btn-block">Sign Up</button>
+                    <p class="muted-text">Already have an account? <a href="login.html">Log in</a></p>
+                    <p class="form-message" aria-live="polite"></p>
+                </form>
+            </section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Yanbu Industrial College.</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

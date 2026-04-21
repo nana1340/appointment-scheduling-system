@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Profile | YIC Appointment System</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <div>
+                    <h1>Appointment</h1>
+                    <p>YIC Appointment</p>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a href="manage-slots.html">Manage Slots</a>
+                <a href="manage-appointments.html">Manage Appointments</a>
+                <a class="is-active" href="admin-profile.html">Profile</a>
+            </nav>
+        </aside>
+
+        <div class="content-area">
+            <header class="topbar">
+                <div class="brand">
+                    <span class="brand-mark">YIC</span>
+                    <div>
+                        <h1>Appointment Scheduling System</h1>
+                        <p>Yanbu Industrial College</p>
+                    </div>
+                </div>
+            </header>
+
+            <main class="main-content">
+                <section class="panel-card profile-layout">
+                    <article class="profile-summary">
+                        <div class="avatar-circle">S</div>
+                        <h2>Dr. Sara Hassan</h2>
+                        <span class="badge">Admin</span>
+
+                        <div class="mini-card">
+                            <h3>Next Appointment</h3>
+                            <p>Date: April 20, 2026</p>
+                            <p>Time: 10:00 AM - 10:30 AM</p>
+                            <p>Student: Lama Ali</p>
+                            <p><span class="badge badge-success">Confirmed</span></p>
+                        </div>
+                    </article>
+
+                    <section>
+                        <form class="profile-form needs-validation" data-success-message="Admin profile saved successfully.">
+                            <h3>Profile Information</h3>
+                            <div class="form-grid">
+                                <div>
+                                    <label for="admin-name">Full Name</label>
+                                    <input id="admin-name" name="full_name" type="text" value="Dr. Sara Hassan" required>
+                                </div>
+                                <div>
+                                    <label for="admin-email">Email Address</label>
+                                    <input id="admin-email" name="email" type="email" value="dr.sara@yic.edu.sa" required>
+                                </div>
+                                <div>
+                                    <label for="admin-id">Admin ID</label>
+                                    <input id="admin-id" name="admin_id" type="text" value="ADM002" required>
+                                </div>
+                                <div>
+                                    <label for="admin-phone">Phone Number</label>
+                                    <input id="admin-phone" name="phone" type="tel" value="0500000006" required>
+                                </div>
+                            </div>
+                            <div class="button-row">
+                                <button type="submit" class="btn btn-primary">Save Changes</button>
+                            </div>
+                            <hr>
+                            <div class="profile-actions">
+                                <label class="checkbox-row notification-row">
+                                    <input type="checkbox" name="push_notifications">
+                                    <span>Push Notifications</span>
+                                </label>
+                                <a class="btn btn-danger" href="login.html">Logout</a>
+                            </div>
+                            <p class="form-message" aria-live="polite"></p>
+                        </form>
+                    </section>
+                </section>
+            </main>
+
+            <footer class="site-footer">
+                <p>&copy; 2026 Yanbu Industrial College.</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

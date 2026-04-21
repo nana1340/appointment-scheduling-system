@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | YIC Appointment System</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <aside class="sidebar">
+            <div class="brand brand-sidebar">
+                <div>
+                    <h1>Appointment</h1>
+                    <p>YIC Appointment</p>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="book-appointment.html">Book Appointment</a>
+                <a href="my-appointments.html">My Appointments</a>
+                <a class="is-active" href="profile.html">My Profile</a>
+            </nav>
+        </aside>
+
+        <div class="content-area">
+            <header class="topbar">
+                <div class="brand">
+                    <span class="brand-mark">YIC</span>
+                    <div>
+                        <h1>Appointment Scheduling System</h1>
+                        <p>Yanbu Industrial College</p>
+                    </div>
+                </div>
+            </header>
+            <main class="main-content">
+                <section class="panel-card profile-layout">
+                    <article class="profile-summary">
+                        <div class="avatar-circle">L</div>
+                        <h2>Lama Ali</h2>
+                        <span class="badge">Student</span>
+
+                        <div class="mini-card">
+                            <h3>Next Appointment</h3>
+                            <p>Date: April 20, 2026</p>
+                            <p>Time: 10:00 AM - 10:30 AM</p>
+                            <p>Staff: Dr. Sara Hassan</p>
+                            <p><span class="badge badge-success">Confirmed</span></p>
+                        </div>
+                    </article>
+
+                    <section>
+                        <form class="profile-form needs-validation" data-success-message="Profile changes saved in this demo.">
+                            <h3>Profile Information</h3>
+                            <div class="form-grid">
+                                <div>
+                                    <label for="profile-name">Full Name</label>
+                                    <input id="profile-name" name="full_name" type="text" value="Lama Ali" required>
+                                </div>
+                                <div>
+                                    <label for="profile-email">Email Address</label>
+                                    <input id="profile-email" name="email" type="email" value="lama@stu.yic.edu.sa" required>
+                                </div>
+                                <div>
+                                    <label for="profile-id">Student ID</label>
+                                    <input id="profile-id" name="student_id" type="text" value="2023001" required>
+                                </div>
+                                <div>
+                                    <label for="profile-major">Major</label>
+                                    <input id="profile-major" name="major" type="text" value="Computer Science" required>
+                                </div>
+                                <div>
+                                    <label for="profile-year">Year Level</label>
+                                    <input id="profile-year" name="year_level" type="text" value="3" required>
+                                </div>
+                                <div>
+                                    <label for="profile-phone">Phone Number</label>
+                                    <input id="profile-phone" name="phone" type="tel" value="0500000002" required>
+                                </div>
+                            </div>
+                            <div class="button-row">
+                                <button type="submit" class="btn btn-primary">Save Changes</button>
+                            </div>
+                            <hr>
+                            <div class="profile-actions">
+                                <label class="checkbox-row notification-row">
+                                    <input type="checkbox" name="push_notifications">
+                                    <span>Push Notifications</span>
+                                </label>
+                                <a class="btn btn-danger" href="login.html">Logout</a>
+                            </div>
+                            <p class="form-message" aria-live="polite"></p>
+                        </form>
+                    </section>
+                </section>
+            </main>
+
+            <footer class="site-footer">
+                <p>© 2026 Yanbu Industrial College.</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
